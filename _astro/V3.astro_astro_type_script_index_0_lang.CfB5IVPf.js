@@ -1,0 +1,1 @@
+document.addEventListener(`play`,e=>{let t=e.target;t.muted||document.querySelectorAll(`audio, video`).forEach(e=>{e!==t&&!e.muted&&e.pause()})},!0);var e=()=>setTimeout(()=>{document.documentElement.dataset.glide=``},100);document.readyState===`complete`?e():addEventListener(`load`,e,{once:!0});

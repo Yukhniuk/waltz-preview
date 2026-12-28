@@ -1,0 +1,1 @@
+function e(e,t,n=0){let r=t.closest(`.sh`),i=parseFloat(getComputedStyle(r).scale)||1,a=0,o=t.offsetHeight/2+n;for(let e=t;e&&e!==r;e=e.offsetParent)a+=e.offsetLeft,o+=e.offsetTop;return e.style.setProperty(`--x`,`${a*i}px`),e.style.setProperty(`--y`,`${o*i}px`),o*i}export{e as t};

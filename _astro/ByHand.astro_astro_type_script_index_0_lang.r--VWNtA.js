@@ -1,0 +1,1 @@
+var e=document.querySelector(`[data-bh]`);document.querySelector(`[data-bh-open]`).addEventListener(`click`,()=>e.showModal()),e.querySelector(`[data-bh-close]`).addEventListener(`click`,()=>e.close()),e.addEventListener(`click`,t=>{t.target===e&&e.close()});
