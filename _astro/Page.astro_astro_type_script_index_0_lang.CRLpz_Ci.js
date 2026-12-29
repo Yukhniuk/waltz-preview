@@ -1,0 +1,1 @@
+var e=()=>setTimeout(()=>{document.documentElement.dataset.glide=``},100);document.readyState===`complete`?e():addEventListener(`load`,e,{once:!0});
