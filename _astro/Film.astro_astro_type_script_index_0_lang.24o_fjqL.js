@@ -1,1 +1,0 @@
-document.querySelectorAll(`[data-film]`).forEach(e=>{let t=e.querySelector(`dialog`),n=t.querySelector(`video`);e.querySelector(`.fm-open`).addEventListener(`click`,()=>{t.showModal(),n.focus(),n.play()}),e.querySelector(`.fm-close`).addEventListener(`click`,()=>t.close()),t.addEventListener(`click`,e=>{e.target===t&&t.close()}),t.addEventListener(`close`,()=>n.pause())});

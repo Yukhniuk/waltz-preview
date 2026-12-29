@@ -1,0 +1,1 @@
+import{t as e}from"./copy.CedJKpWt.js";var t=document.querySelector(`[data-cnx]`),n=[...t.querySelectorAll(`[data-way]`)];n.forEach(e=>e.addEventListener(`click`,()=>{n.forEach(t=>t.setAttribute(`aria-pressed`,String(t===e))),t.querySelectorAll(`[data-card]`).forEach(t=>t.toggleAttribute(`inert`,t.dataset.card!==e.dataset.way))})),e(t);
