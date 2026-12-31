@@ -1,0 +1,1 @@
+function e(e,n,r){e.toggleAttribute(`data-moves`,r),t(e,{x:n.offsetLeft,y:n.offsetTop,w:n.offsetWidth,h:n.offsetHeight})}function t(e,t){for(let[n,r]of Object.entries(t))e.style.setProperty(`--${n}`,`${r}px`)}export{e as n,t};

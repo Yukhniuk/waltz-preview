@@ -1,0 +1,1 @@
+var e=matchMedia(`(prefers-reduced-motion: reduce)`),t=()=>e.matches,n=()=>e.matches?`auto`:`smooth`;export{t as n,n as t};

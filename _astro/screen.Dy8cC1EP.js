@@ -1,0 +1,1 @@
+var e=matchMedia(`(width < 64rem)`),t=matchMedia(`(width < 33rem)`);export{e as n,t};
